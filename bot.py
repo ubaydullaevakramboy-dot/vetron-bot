@@ -22,7 +22,7 @@ MAHSULOTLAR:
 
 2. Bronchactive
 - Narxi: 1 L - 350,000 so'm
-- Tavsif: Chorva va parranda nafas yo'llari salomatligini qo'llab-quvvatlaydigan vosita. Bronxit, yo'tal va nafas olish qiyinchiliklarida yordam beradi, o'pka faoliyatini yaxshilaydi.
+- Tavsif: Parrandalar nafas yo'llari salomatligini qo'llab-quvvatlaydigan vosita. Bronxit, yo'tal va nafas olish qiyinchiliklarida yordam beradi, o'pka faoliyatini yaxshilaydi.
 
 3. Power Avien
 - Narxi: 1 L - 200,000 so'm
