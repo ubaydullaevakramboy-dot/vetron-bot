@@ -17,7 +17,7 @@ MAHSULOTLAR:
 
 1. Doracid Spray
 - Narxi: 1 L - 600,000 so'm | 5 L - 2,700,000 so'm
-- Tavsif: Chorva va parranda mollarida teri hamda tuyoq infeksiyalarini davolash va oldini olish uchun ishlatiladigan spray. Yaralar, chirish, bakterial va zamburug'li infeksiyalarga qarshi samarali.
+- Tavsif: Chorva mollarida yashur-oqsil kasalligida ogzida va yelindagi yara hamda tuyoq infeksiyalarini davolash va oldini olish uchun ishlatiladigan spray. Yaralar, chirish, bakterial va zamburug'li infeksiyalarga qarshi samarali.
 - Qo'llanilishi: Tozalangan joyga to'g'ridan-to'g'ri purkaladi.
 
 2. Bronchactive
