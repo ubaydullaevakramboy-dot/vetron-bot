@@ -4,7 +4,6 @@ from groq import Groq
 from telegram import Update, ReplyKeyboardMarkup, KeyboardButton
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 
-# Tokenlar endi kod ichida emas - Railway "Variables" bo'limidan olinadi
 TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
 GROQ_API_KEY = os.environ["GROQ_API_KEY"]
 
@@ -40,14 +39,14 @@ async def msg(u, c):
     if uid not in hist:
         hist[uid] = []
     hist[uid].append({"role": "user", "content": u.message.text})
-    if len(hist[uid]) > 20:
-        hist[uid] = hist[uid][-20:]
+    if len(hist[uid]) > 8:
+        hist[uid] = hist[uid][-8:]
     await c.bot.send_chat_action(u.effective_chat.id, "typing")
     try:
         r = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="llama-3.1-8b-instant",
             messages=[{"role": "system", "content": SYSTEM}] + hist[uid],
-            max_tokens=800
+            max_tokens=500
         )
         reply = r.choices[0].message.content
         hist[uid].append({"role": "assistant", "content": reply})
